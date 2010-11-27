@@ -38,7 +38,7 @@ namespace Fuel;
 class Session {
 
 }
-```php
+```
 
 ```php
 namespace Fuel;
