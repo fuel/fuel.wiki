@@ -18,6 +18,10 @@ Line endings should be Unix-style LF.
 
 All file names must be all lower case. No exceptions.
 
+**Encoding**
+
+Files should be saved with UTF-8 encoding and the BOM should not be used.
+
 ##Naming Conventions
 
 **Classes**
@@ -53,3 +57,74 @@ class Fuel_Session {
 }
 ```
 
+**Variables**
+
+Variable names should be concise, and contain only lower case letters and underscores.  Loop iterators should be short, preferably a single character.
+
+```php
+$first_name
+$buffer
+for ($i = 0; $i < $max; $i++)
+```
+
+**Constants**
+
+Constants follow the same guide lines as variables, with the exception that constants should be all upper case.
+
+```php
+MY_CONSTANT
+TEMPLATE_PATH
+TEXT_DEFAULT
+```
+
+##Keywords
+
+Keywords such as true, false, null, as, etc should be all lower case, as upper case is reserved for constants.
+
+```php
+$var = true;
+$var = false;
+$var = null;
+foreach ($array as $key => $value)
+public function my_function(array $array)
+function my_function($arg = null)
+```
+##Control Statements
+
+The statement key words such as if, for, foreach, while, switch should be followed by a space as should parameter/argument lists and values.  Braces should be placed on a new line, and break should have the same tab as its case.
+
+```php
+if ($arg === true )
+{
+    //do something here
+}
+elseif ($arg === null)
+{
+    //do something else here
+}
+else
+{
+  //catch all do something here
+}
+foreach ($array as $key => $value)
+{
+    //loop here
+}
+for ($i = 0; $i < $max; $i++)
+{
+    //loop here
+}
+while ($i < $max)
+{
+    //loop here
+}
+switch ($var) 
+{
+    case 'value1':
+         //do something here
+    break;
+    default :
+         //do something here 
+    break;
+}
+```
