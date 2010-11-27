@@ -167,3 +167,108 @@ if ($var === false AND $other_var == 'some_value')
 if ($var === false OR false === my_function())
 ```
 
+##White Space
+
+**Indentation**
+
+**Class Declarations**
+
+Class delclarations have the opening brace on the same line;
+
+```php
+class Session {
+
+}
+```
+
+**Function/Method Declarations**
+
+```php
+class Session {
+
+    public static function get_flash($name, $data)
+    {
+        // Some code here
+    }
+
+}
+```
+
+**Variables**
+
+When initializing variables do not do them on a single line.  To enhance code readability these should each be on a separate line.
+
+```php
+$var = ''; //do each on its own line
+$other_var = ''; //do each on its own line
+```
+
+**Brackets and Parenthesis**
+
+No space should come before or after the initial bracket/parenthesis.  There should not be a space before closing bracket/parenthesis.
+
+```php
+$array = array(1, 2, 3, 4);
+$array['my_index'] = 'something';
+for ($i = 0; $i < $max; $i++)
+```
+
+**Control Structures**
+
+Control structures such as if, for, foreach, and etc must have braces on a new line.
+
+```php
+if ($arg === true )
+{
+    //do something here
+}
+elseif ($arg === null)
+{
+    //do something else here
+}
+else
+{
+  //catch all do something here
+}
+foreach ($array as $key => $value)
+{
+    //loop here
+}
+for ($i = 0; $i < $max; $i++)
+{
+    //loop here
+}
+while ($i < $max)
+{
+    //loop here
+}
+switch ($var) 
+{
+    case 'value1':
+         //do something here
+    break;
+    default :
+         //do something here 
+    break;
+}
+```
+
+**Concatenation**
+
+```php
+$string = 'my string '.$var.' the rest of my string';
+```
+
+**Operators**
+
+```php
+$var = 'something';
+if ($var == 'something') //space before and after operator
+$var++; // no space before
+++$var; //no space after
+$var = $some_var + $other_var; //space before and after operator
+```
+
+
+
+
