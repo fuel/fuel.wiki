@@ -18,6 +18,21 @@ class Controller_Example extends Controller\Base {
 
 Methods that can be requested through the URL are prefixed with "action_", this means that you're not limited by PHP's constructs on which name you might use (example: method "list" isn't allowed, "action_list" is no problem). But this also means you can give your controller public methods that can be used from other classes but are not routable.
 
+### Using more parameters from the URL
+Let say we also have the following method in our Controller_Example:
+```php
+	public function name_to_upper($name, $name_2)
+	{
+		$data['name'] = strtoupper($name);
+		$data['name_2'] = strtoupper($name_2);
+		$this->output = View::factory('test/name_to_upper', $data);
+	}
+```
+If we call this method using `www.yoursite.com/example/name_to_upper/fuel/php` it will return the view `test/name_to_upper` with it given "FUEL" and "PHP" as values `$name_1` and `$name_2`.
+
+### Controller in a subdirectory
+You can also put a controller in a subdirectory like `fuel/app/classes/controller/dir/test.php` in such a case the controller must include the dirname in the classname like this `Controller_Dir_Test`. Only 1 level of subdirectories is supported.
+
 ## Special controller methods
 
 ### index()
