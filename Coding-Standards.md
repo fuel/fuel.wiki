@@ -158,13 +158,13 @@ switch ($var)
 }
 ```
 
-##Comparisons, Variable/Returns
+##Comparisons, Logical operators
 
-Comparing function/method returns and variables should be type aware, for example some functions may return false, and when comparing this return the type sensitive operators such as === or !==.   Additionally, use of AND or OR is preferred over && or || for readability.  In some cases this cannot be avoided and the use of && or || as its required may be used.
+Comparing function/method returns and variables should be type aware, for example some functions may return false, and when comparing this return the type sensitive operators such as === or !==.   Additionally, use of *and* or *or* is preferred over && or || for readability.  In some cases this cannot be avoided and the use of && or || as its required may be used.
 
 ```php
-if ($var === false AND $other_var == 'some_value')
-if ($var === false OR false === my_function())
+if ($var === false and $other_var == 'some_value')
+if ($var === false or false === my_function())
 ```
 
 ##White Space
@@ -218,7 +218,7 @@ for ($i = 0; $i < $max; $i++)
 Control structures such as if, for, foreach, and etc must have braces on a new line.
 
 ```php
-if ($arg === true )
+if ($arg === true)
 {
     //do something here
 }
