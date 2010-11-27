@@ -6,5 +6,3 @@ Fuel doesn't have documentation yet and we're still working to get a documentati
 
 ### Contribute documentation
 You can add a page to the wiki by clicking on the "New Page" button, or change existing work by choosing the edit button.
-
-test
