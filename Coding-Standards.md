@@ -2,29 +2,29 @@ These standards for code formatting and documentation must be followed by anyone
 
 ##File Formatting
 
-**Closing PHP Tag**
+###Closing PHP Tag
 
 Files containing only PHP code should always omit the closing PHP tag (?>).  This prevents many of the elusive white screens of death.
 
-**Indentation**
+###Indentation
 
 All indentation should be done using real tabs, NOT soft tabs.
 
-**Line Endings**
+###Line Endings
 
 Line endings should be Unix-style LF.
 
-**File Naming**
+###File Naming
 
 All file names must be all lower case. No exceptions.
 
-**Encoding**
+###Encoding
 
 Files should be saved with UTF-8 encoding and the BOM should not be used.
 
 ##Naming Conventions
 
-**Classes**
+###Classes
 
 Class names must underscores to separate words.  You should never use CamelCase (except in very rare cases).  Each word in the class name should begin with a capital letter.
 
@@ -57,7 +57,7 @@ core/classes/fuel/session.php
 core/classes/fuel/session/cookie.php
 ```
 
-**Methods**
+###Methods
 
 Like class names, method names should use underscores to separate words, not CamelCase.  Method names should also be all lower case.  Protected and private methods should be prefixed with an underscore to enhance code readability.
 
@@ -86,7 +86,7 @@ class View {
 }
 ```
 
-**Variables**
+###Variables
 
 Variable names should be concise, and contain only lower case letters and underscores.  Loop iterators should be short, preferably a single character.
 
@@ -96,7 +96,7 @@ $buffer
 for ($i = 0; $i < $max; $i++)
 ```
 
-**Constants**
+###Constants
 
 Constants follow the same guide lines as variables, with the exception that constants should be all upper case.
 
@@ -169,9 +169,9 @@ if ($var === false or false === my_function())
 
 ##White Space
 
-**Indentation**
+###Indentation
 
-**Class Declarations**
+###Class Declarations
 
 Class delclarations have the opening brace on the same line;
 
@@ -181,7 +181,7 @@ class Session {
 }
 ```
 
-**Function/Method Declarations**
+###Function/Method Declarations
 
 ```php
 class Session {
@@ -194,7 +194,7 @@ class Session {
 }
 ```
 
-**Variables**
+###Variables
 
 When initializing variables do not do them on a single line.  To enhance code readability these should each be on a separate line.
 
@@ -203,7 +203,7 @@ $var = ''; //do each on its own line
 $other_var = ''; //do each on its own line
 ```
 
-**Brackets and Parenthesis**
+###Brackets and Parenthesis
 
 No space should come before or after the initial bracket/parenthesis.  There should not be a space before closing bracket/parenthesis.
 
@@ -213,7 +213,7 @@ $array['my_index'] = 'something';
 for ($i = 0; $i < $max; $i++)
 ```
 
-**Control Structures**
+###Control Structures
 
 Control structures such as if, for, foreach, and etc must have braces on a new line.
 
@@ -253,13 +253,13 @@ switch ($var)
 }
 ```
 
-**Concatenation**
+###Concatenation
 
 ```php
 $string = 'my string '.$var.' the rest of my string';
 ```
 
-**Operators**
+###Operators
 
 ```php
 $var = 'something';
