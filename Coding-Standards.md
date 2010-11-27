@@ -26,12 +26,26 @@ Files should be saved with UTF-8 encoding and the BOM should not be used.
 
 **Classes**
 
-Class names must start with "Fuel_" and use underscores to separate words.  You should never use CamelCase (except in very rare cases).  Each word in the class name should begin with a capital letter.
+Class names must underscores to separate words.  You should never use CamelCase (except in very rare cases).  Each word in the class name should begin with a capital letter.
 
 The underscores in the class names will be replaced by a directory separator during autoloading and that used as the file path.  Here is an example:
 
 ```php
-class Fuel_Session {
+namespace Fuel;
+
+// ------------------------------------------------------------------------
+
+class Session {
+
+}
+```php
+
+```php
+namespace Fuel;
+
+// --------------------------------------------------------------------
+
+class Session_Cookie extends Session_Driver {
 
 }
 ```
@@ -40,16 +54,31 @@ This would result in the following file path:
 
 ```text
 core/classes/fuel/session.php
+core/classes/fuel/session/cookie.php
 ```
 
 **Methods**
 
-Like class names, method names should use underscores to separate words, not CamelCase.  Method names should also be all lower case.
+Like class names, method names should use underscores to separate words, not CamelCase.  Method names should also be all lower case.  Protected and private methods should be prefixed with an underscore to enhance code readability.
 
 ```php
-class Fuel_Session {
+class Session {
 
     public static function get_flash($name, $data)
+    {
+        // Some code here
+    }
+
+}
+```
+
+```php
+class View {
+
+    // Array of global view data
+    protected static $_global_data = array();
+
+   protected static function capture($view_filename, array $view_data)
     {
         // Some code here
     }
@@ -137,3 +166,4 @@ Comparing function/method returns and variables should be type aware, for exampl
 if ($var === false AND $other_var == 'some_value')
 if ($var === false OR false === my_function())
 ```
+
