@@ -19,4 +19,6 @@ This will create the default installation of the Fuel framework on your web serv
     index.php
 ```
 
+##Next Steps
+* [[Controller Basics|Controllers]]
   
