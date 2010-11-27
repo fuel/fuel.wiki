@@ -1,6 +1,6 @@
 These standards for code formatting and documentation must be followed by anyone contributing to Fuel.  Any contributions that do not meet these guidelines will not be accepted.
 
-#File Formatting
+##File Formatting
 
 **Closing PHP Tag**
 
@@ -18,7 +18,7 @@ Line endings should be Unix-style LF.
 
 All file names must be all lower case. No exceptions.
 
-#Naming Conventions
+##Naming Conventions
 
 **Classes**
 
