@@ -89,9 +89,9 @@ foreach ($array as $key => $value)
 public function my_function(array $array)
 function my_function($arg = null)
 ```
-##Control Statements
+##Control Structures
 
-The statement key words such as if, for, foreach, while, switch should be followed by a space as should parameter/argument lists and values.  Braces should be placed on a new line, and break should have the same tab as its case.
+The structure keywords such as if, for, foreach, while, switch should be followed by a space as should parameter/argument lists and values.  Braces should be placed on a new line, and break should have the same tab as its case.
 
 ```php
 if ($arg === true )
@@ -127,4 +127,13 @@ switch ($var)
          //do something here 
     break;
 }
+```
+
+##Comparisons, Variable/Returns
+
+Comparing function/method returns and variables should be type aware, for example some functions may return false, and when comparing this return the type sensitive operators such as === or !==.   Additionally, use of AND or OR is preferred over && or || for readability.  In some cases this cannot be avoided and the use of && or || as its required may be used.
+
+```php
+if ($var === false AND $other_var == 'some_value')
+if ($var === false OR false === my_function())
 ```
