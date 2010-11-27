@@ -5,4 +5,4 @@ Fuel doesn't have documentation yet and we're still working to get a documentati
 [[Overview of pages in Wiki|_pages]]
 
 ### Contribute
-You can add a page to the wiki by clicking on the "New Page" button.
+You can add a page to the wiki by clicking on the "New Page" button, or change existing work by choosing the edit button.
