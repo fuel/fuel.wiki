@@ -36,7 +36,7 @@
 * [[Session]] (with file based, cookie & database drivers)
 * [[Validation]]
 * Upload (Planned)
-* [[Template Controller]]
+* [[Templating base controller]]
 
 ### Helpers
 * [[Asset]]
@@ -52,8 +52,8 @@
 * Image Manipulation (Planned)
 
 ### Communication
-* Ftp
-* REST base controller
+* [[Ftp]]
+* [[REST base controller]]
 
 ## Packages
 * [[Active Record]]
