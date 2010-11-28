@@ -6,5 +6,8 @@ Used to be called "autoload" in other frameworks, changed the name to differenti
 ### Application modules
 A way of seperating application code into modules. While they can be portable between applications they can also be tied to a specific application. Read more at [[Application modules]].
 
+### Cascading Filesystem (CFS)
+An approach to directory structure from the view that you should be able to copy-paste all system, packages and application classes into the same directory without overwriting anything. Read more at [[Cascading Filesystem]]
+
 ### Packages
 Extending the package of Core classes. These consist mostly of a "package" of classes for specific functionality (for example: Active Record). Read more at [[Packages]].
