@@ -9,4 +9,4 @@
 * mod_rewrite (or similar functionality) enabled to exclude index.php from URL
 
 ##Classes or packages requirements
-* MySQL or PDO compatible database for Database class & ActiveRecord package
+* **Database / ActiveRecord:** MySQL or PDO compatible database
