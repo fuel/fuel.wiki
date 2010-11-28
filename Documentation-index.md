@@ -2,12 +2,17 @@
 
 ### Before you start
 * [[Requirements]]
-* [[Features|http://fuelphp.com/features]] (at fuelphp.com)
 * [[Download]]
+* [[Fuel glossary]]
 
 ### The basics
 * [[Installation]]
 * [[Controllers]]
+* [[Views]]
+* [[Classes]]
+* [[Models]]
+* [[URL Routing]]
+* [[Configuration]]
 
 ## Advanced usage
 * [[Configuring Fuel's autoloader]]
