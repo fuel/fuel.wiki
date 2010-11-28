@@ -13,7 +13,7 @@
 * [[Models]]
 * [[URL Routing]]
 * [[Configuration]]
-* [[Cascading FileSystem (CFS]]
+* [[Cascading Filesystem]]
 
 ### System classes
 * [[Request]]
