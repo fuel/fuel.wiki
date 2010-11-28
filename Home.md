@@ -14,4 +14,4 @@ Please take a second to read our [[Coding Standards]]. Any contributions that do
 
 ### Contribute documentation
 You can add a page to the wiki by clicking on the "New Page" button, or change existing work by choosing the edit button.
-**Use Markdown as formatting, the Help will provide guidance if you don't know the syntax.**
+**Use Markdown as formatting, clicking Help in the editor will provide guidance if you don't know the syntax.**
