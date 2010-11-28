@@ -16,39 +16,39 @@
 * [[Cascading FileSystem (CFS]]
 
 ### Core classes
-* Request
-* Event handling
-* Lang
-* Log
-* Benchmark
+* [[Request]]
+* [[Event handling]]
+* [[Lang]]
+* [[Log]]
+* [[Benchmark]]
 
 ## Classes
 
 ### Data storage
-* SQL Database Query Builder (sqlite, mysql, mssql)
-* Caching (with file based driver; memcached & sqlite drivers planned)
-* Migrations
+* [[Database Query Builder]] (mysql & pdo-compatible)
+* [[Caching]] (with file based driver; memcached & sqlite drivers planned)
+* [[Migrations]]
 * NoSQL (Planned)
 
 ### User input & output classes
-* Input
-* Session (with file based, cookie & database drivers)
-* Validation
-* Security (Mostly planned, CSRF is ready)
+* [[Input]]
+* [[Security]] (Mostly planned, CSRF is ready)
+* [[Session]] (with file based, cookie & database drivers)
+* [[Validation]]
 * Upload (Planned)
-* Template Controller
+* [[Template Controller]]
 
 ### Helpers
-* Asset
-* Form
-* Pagination
-* Cookie
-* Crypt (encode, decode, encrypt strings)
-* HTML
-* URL
-* Date
-* Array
-* Debug
+* [[Asset]]
+* [[Form]]
+* [[Pagination]]
+* [[Cookie]]
+* [[Crypt]] (encode, decode, encrypt strings)
+* [[HTML]]
+* [[URL]]
+* [[Date]]
+* [[Array]]
+* [[Debug]]
 * Image Manipulation (Planned)
 
 ### Communication
