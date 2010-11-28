@@ -10,6 +10,7 @@
 * [[Controllers]]
 
 ## Advanced usage
+* [[Configuring Fuel's autoloader]]
 * [[Packages]]
 * [[Application Modules]]
 * [[Extending core classes]]
