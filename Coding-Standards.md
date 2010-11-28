@@ -171,9 +171,11 @@ if ($var === false or false === my_function())
 
 ###Indentation
 
-###Class Declarations
+Tab (not soft tabs) indentation is required.  
 
-Class delclarations have the opening brace on the same line;
+###Class/Interface Declarations
+
+Class/interface declarations have the opening brace on the same line:
 
 ```php
 class Session {
@@ -182,6 +184,8 @@ class Session {
 ```
 
 ###Function/Method Declarations
+
+The function/method opening brace must always begin on a new line and have the same indentation as its structure.
 
 ```php
 class Session {
@@ -215,7 +219,7 @@ for ($i = 0; $i < $max; $i++)
 
 ###Control Structures
 
-Control structures such as if, for, foreach, and etc must have braces on a new line.
+Control structures such as if, for, foreach, and etc must have braces on a new line and have the same indentation as its structure.
 
 ```php
 if ($arg === true)
@@ -255,8 +259,14 @@ switch ($var)
 
 ###Concatenation
 
+String concatenation should not contain spaces around the joined parts
+
 ```php
+//yes
 $string = 'my string '.$var.' the rest of my string';
+
+//no
+$string = 'my string ' . $var . ' the rest of my string';
 ```
 
 ###Operators
