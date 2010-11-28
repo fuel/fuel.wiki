@@ -18,4 +18,4 @@
 * [[Configuring Fuel's autoloader]]
 * [[Packages]]
 * [[Application Modules]]
-* [[Extending core classes]]
+* [[Extending and Replacing Core Classes]]
