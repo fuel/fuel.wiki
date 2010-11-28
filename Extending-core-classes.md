@@ -6,7 +6,6 @@ For example, to extend the View class, create this file: `fuel/app/classes/view.
 
 ```php
 class View extends \Fuel\View {
-{
 	//your code here
 }
 ```
@@ -23,7 +22,6 @@ Follow the same procedure as extending core classes with the exception of using 
 
 ```php
 class View {
-{
 	//your code here
 }
 ```
