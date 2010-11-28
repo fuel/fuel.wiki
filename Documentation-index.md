@@ -15,7 +15,7 @@
 * [[Configuration]]
 * [[Cascading FileSystem (CFS]]
 
-### Core classes
+### System classes
 * [[Request]]
 * [[Event handling]]
 * [[Lang]]
