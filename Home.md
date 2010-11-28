@@ -7,7 +7,7 @@ Fuel doesn't have documentation yet and we're still working to get a documentati
 * [[Download]]
 * [[Installation]]
 
-[[Overview of pages in Wiki|_pages]]
+[[Documentation index]]
 
 ### Contribute to the core
 Please take a second to read our [[Coding Standards]]. Any contributions that do not meet these guidelines will not be accepted. Otherwise: fork, commit & make pull-request. If you don't know how: [[http://help.github.com/forking/]]
