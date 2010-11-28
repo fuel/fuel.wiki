@@ -13,9 +13,55 @@
 * [[Models]]
 * [[URL Routing]]
 * [[Configuration]]
+* [[Cascading FileSystem (CFS]]
+
+### Core classes
+* Request
+* Event handling
+* Lang
+* Log
+* Benchmark
+
+## Classes
+
+### Data storage
+* SQL Database Query Builder (sqlite, mysql, mssql)
+* Caching (with file based driver; memcached & sqlite drivers planned)
+* Migrations
+* NoSQL (Planned)
+
+### User input & output classes
+* Input
+* Session (with file based, cookie & database drivers)
+* Validation
+* Security (Mostly planned, CSRF is ready)
+* Upload (Planned)
+* Template Controller
+
+### Helpers
+* Asset
+* Form
+* Pagination
+* Cookie
+* Crypt (encode, decode, encrypt strings)
+* HTML
+* URL
+* Date
+* Array
+* Debug
+* Image Manipulation (Planned)
+
+### Communication
+* Ftp
+* REST base controller
+
+## Packages
+* [[Active Record]]
+* [[Auth: Login, Group & ACL]]
 
 ## Advanced usage
 * [[Configuring Fuel's autoloader]]
 * [[Packages]]
 * [[Application Modules]]
+* [[HMVC]]
 * [[Extending and Replacing Core Classes]]
