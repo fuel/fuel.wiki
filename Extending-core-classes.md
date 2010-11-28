@@ -1,4 +1,4 @@
-##Extending the Core Classes
+##Extending Core Classes
 
 Create a file with the same name, and same class name for the core class you wish the extend and place it in the `app/classes` directory.
 
@@ -11,9 +11,19 @@ class View extends \Fuel\View {
 }
 ```
 
-Your class will be loaded instead of the core class.  To utilize your new class call it as normal.
+Your class will be loaded in addition to & extending the core class.  To utilize your new class, call it as usual.
 
 ```php
 	$data['partials']['body'] = View::factory('home/index', $data)->render();
 	$this->output = View::factory('layouts/default', $data);
+```
+##Replacing Core Classes
+
+Follow the same procedure as extending core classes with the exception of using the extends keyword.
+
+```php
+class View {
+{
+	//your code here
+}
 ```
