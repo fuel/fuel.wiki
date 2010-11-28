@@ -1,5 +1,8 @@
 All specific terminology used by Fuel should be explained in short here.
 
+### Always load
+Used to be called "autoload" in other frameworks, changed the name to differentiate from class autoloading. Is meant to load classes, config and language files without them needing to be called specificly.
+
 ### Application modules
 A way of seperating application code into modules. While they can be portable between applications they can also be tied to a specific application. Read more at [[Application modules]].
 
