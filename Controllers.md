@@ -57,5 +57,5 @@ This property holds the Request object and may not be overwritten, it can be use
 This property holds the output that will be given to the browser, if you want to output anything don't `echo` it just add it to the $this->output property.
 
 ## Related
-* [[Application Modules]] (not yet available)
-* [[Extending core libraries]] (not yet available)
+* [[Application Modules]]
+* [[Extending core classes]]
