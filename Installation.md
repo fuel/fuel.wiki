@@ -19,6 +19,10 @@ This will create the default installation of the Fuel framework on your web serv
     index.php
 ```
 
+## Configuration
+
+The main configuration can be found at `fuel/app/config/config.php`. Edit it to your liking.
+
 ##Next Steps
 * [[Controller Basics|Controllers]]
   
