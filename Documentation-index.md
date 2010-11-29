@@ -1,6 +1,6 @@
 ## FuelPHP
 
-The blue links are available pages, the red ones are yet to be written. Help us out by starting such a page, click on any of their links to edit & create.
+The blue links are available pages, the red ones are yet to be written. Help us out by starting such a page: click on any of their links to edit & create.
 
 ### Before you start
 * [[Requirements]]
