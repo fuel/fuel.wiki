@@ -18,4 +18,4 @@ Please take a second to read our [[Coding Standards]]. Any contributions that do
 You can add a page to the wiki by clicking on the "New Page" button, or change existing work by choosing the edit button.
 **Use Markdown as formatting, clicking Help in the editor will provide guidance if you don't know the syntax.**
 
-All pages we expect to need are already in the [[Documentation index]], the blue ones have already been started and the red ones are yet to be created. Click on any of the red links to start creating the page.
+Most pages we expect to need are already mentioned in the [[Documentation index]], the blue ones have already been started and the red ones are yet to be created. Click on any of the red links to start creating the page.
