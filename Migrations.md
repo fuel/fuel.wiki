@@ -6,20 +6,20 @@ The database table `migration` tracks which migrations have already been run so 
 
 	<?php defined('COREPATH') OR exit('No direct script access allowed');
 
-	class Migration_Test extends Migration {
+	class Migration_Example extends Migration {
 
-		function up() 
+		function up()
 		{
-			DB::query('CREATE TABLE `articles` (`id` INT(11), 'title' VARCHAR(100), 'body' TEXT);')->execute();
+			DB::query('CREATE TABLE `articles` (`id` INT(11), `title` VARCHAR(100), `body` TEXT);')->execute();
 		}
 
-		function down() 
+		function down()
 		{
 			DB::query('DROP TABLE `articles`')->execute();
 		}
 	}
 
-This file should be app/migrations/001_Test.php. The prefix should be an incremental count starting at 001, do not skip numbers and do not have two numbers that match.
+This file should be app/migrations/001_Example.php. The prefix should be an incremental count starting at 001, do not skip numbers and do not have two numbers that match.
 
 **Running Migrations**
 
