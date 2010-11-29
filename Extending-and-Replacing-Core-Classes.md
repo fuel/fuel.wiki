@@ -5,6 +5,8 @@ Create a file with the same name, and same class name for the core class you wis
 For example, to extend the View class, create this file: `fuel/app/classes/view.php`:
 
 ```php
+namespace Fuel\Application;
+
 class View extends Fuel\View {
 	//your code here
 }
@@ -24,6 +26,8 @@ You can still use the original class using `Fuel\View` after extending or replac
 Follow the same procedure as extending core classes with the exception of using the extends keyword.
 
 ```php
+namespace Fuel\Application;
+
 class View {
 	//your code here
 }
