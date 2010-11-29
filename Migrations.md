@@ -4,7 +4,7 @@ The database table `migration` tracks which migrations have already been run so 
 
 **Anatomy of a Migration**
 
-<?php defined('BASEPATH') OR exit('No direct script access allowed');
+	<?php defined('COREPATH') OR exit('No direct script access allowed');
 
 	class Migration_Test extends Migration {
 
