@@ -35,7 +35,7 @@ namespace Fuel\Session;
 
 ```
 
-If for some reason you need to include multiple namespaces in the same file, you must use curly braces around the entire namespace:
+If for some reason you need to include multiple namespaces in the same file, you must use curly braces around the entire namespace.  However, we strongly discourage this, and it should not be used.
 
 ```php
 namespace Fuel
