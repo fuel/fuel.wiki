@@ -39,6 +39,8 @@ Welcome, <?php echo $username; ?>.
 ###Method 1 (using example view above):
 
 ```php
+namespace Fuel\Application;
+
 class Controller_Home extends Controller\Base {
 	
 	$data = array(); //stores variables going to views
@@ -54,6 +56,8 @@ class Controller_Home extends Controller\Base {
 ###Method 2 (using example view above):
 
 ```php
+namespace Fuel\Application;
+
 class Controller_Home extends Controller\Base {
 	//create the view
 	$view = new View('home/index');
@@ -73,6 +77,8 @@ class Controller_Home extends Controller\Base {
 
 ###Method 3 (using example view above):
 ```php
+namespace Fuel\Application;
+
 class Controller_Home extends Controller\Base {
 	$data = array(); //stores variables going to views
 	
@@ -137,6 +143,8 @@ fuel/app/views/footer.php
 ###Method 1 (using example views above):
 
 ```php
+namespace Fuel\Application;
+
 class Controller_Home extends Controller\Base {
 	//create the view
 	$view = new View('layout');
@@ -160,6 +168,8 @@ class Controller_Home extends Controller\Base {
 ###Method 2 (using example views above):
 
 ```php
+namespace Fuel\Application;
+
 class Controller_Home extends Controller\Base {
 	//assign variables
 	$data = array(); 
