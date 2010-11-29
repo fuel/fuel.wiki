@@ -6,6 +6,8 @@ Controllers are classes that can be reached through the URL and take care of han
 ## Creating a controller
 In Fuel Controllers are put in the `fuel/classes/controller` directory. They should (but don't have to) extend the Controller\Base class and are prefixed by default by "Controller_". Below is an example of the controller "example":
 ```php
+namespace Fuel\Application;
+
 class Controller_Example extends Controller\Base {
 
 	public function action_index()
