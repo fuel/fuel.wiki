@@ -19,6 +19,8 @@ The database table `migration` tracks which migrations have already been run so 
 		}
 	}
 
+This file should be app/migrations/001_Test.php. The prefix should be an incremental count starting at 001, do not skip numbers and do not have two numbers that match.
+
 **Running Migrations**
 
     Migrate::up(); // Go to the next migration in order
