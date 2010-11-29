@@ -4,7 +4,9 @@ The database table `migration` tracks which migrations have already been run so 
 
 **Anatomy of a Migration**
 
-	<?php defined('COREPATH') OR exit('No direct script access allowed');
+	<?php
+
+	namespace Fuel\Application;
 
 	class Migration_Example extends Migration {
 
