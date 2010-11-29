@@ -22,4 +22,4 @@ That will be loaded from app/classes/session/driver.php
 ## Related
 * [[Controllers]]
 * [[Application Modules]]
-* [[Extending core classes]]
+* [[Extending and Replacing Core Classes]]
