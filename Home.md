@@ -1,6 +1,6 @@
 ## Documentation
 
-Fuel doesn't have documentation yet and we're still working to get a documentation template off the ground. Until then we encourage anyone that might want to help, to contribute documentation to this Wiki. We'll probably close it down once the work on official documentation starts, but all your contributed work will be incorporated into the official documentation.
+Fuel doesn't have documentation yet and we're working to get official documentation off the ground. Until then we encourage anyone that might want to help, to contribute documentation to this Wiki. We'll probably close it down once the work on official documentation starts, but all your contributed work will be incorporated into the official documentation.
 
 **This is community provided documentation, NOT official documentation**
 
