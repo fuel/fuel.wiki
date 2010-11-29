@@ -24,6 +24,96 @@ Files should be saved with UTF-8 encoding and the BOM should not be used.
 
 ##Naming Conventions
 
+###Namespaces
+
+All core classes must be under the Fuel namespace.  You can use sub-namespaces, but they must fall under the Fuel namespace:
+
+These standards for code formatting and documentation must be followed by anyone contributing to Fuel.  Any contributions that do not meet these guidelines will not be accepted.
+
+##File Formatting
+
+###Closing PHP Tag
+
+Files containing only PHP code should always omit the closing PHP tag (?>).  This prevents many of the elusive white screens of death.
+
+###Indentation
+
+All indentation should be done using real tabs, NOT soft tabs.
+
+###Line Endings
+
+Line endings should be Unix-style LF.
+
+###File Naming
+
+All file names must be all lower case. No exceptions.
+
+###Encoding
+
+Files should be saved with UTF-8 encoding and the BOM should not be used.
+
+##Naming Conventions
+
+###Namespaces
+
+All core classes must be under the Fuel namespace.  You can use sub-namespaces, but they must fall under the Fuel namespace:
+
+These standards for code formatting and documentation must be followed by anyone contributing to Fuel.  Any contributions that do not meet these guidelines will not be accepted.
+
+##File Formatting
+
+###Closing PHP Tag
+
+Files containing only PHP code should always omit the closing PHP tag (?>).  This prevents many of the elusive white screens of death.
+
+###Indentation
+
+All indentation should be done using real tabs, NOT soft tabs.
+
+###Line Endings
+
+Line endings should be Unix-style LF.
+
+###File Naming
+
+All file names must be all lower case. No exceptions.
+
+###Encoding
+
+Files should be saved with UTF-8 encoding and the BOM should not be used.
+
+##Naming Conventions
+
+###Namespaces
+
+All core classes must be under the Fuel namespace.  You can use sub-namespaces, but they must fall under the Fuel namespace:
+
+```php
+namespace Fuel;
+namespace Fuel\Controller;
+namespace Fuel\Session;
+
+```
+
+If for some reason you need to include multiple namespaces in the same file, you must use curly braces around the entire namespace:
+
+```php
+namespace Fuel;
+{
+    class Foo {
+        // Code here
+    }
+}
+
+namespace Fuel\Bar
+{
+    class Hello {
+        // Code here
+    }
+}
+
+```
+
 ###Classes
 
 Class names must underscores to separate words.  You should never use CamelCase (except in very rare cases).  Each word in the class name should begin with a capital letter.
