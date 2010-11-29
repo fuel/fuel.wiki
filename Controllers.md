@@ -58,4 +58,4 @@ This property holds the output that will be given to the browser, if you want to
 
 ## Related
 * [[Application Modules]]
-* [[Extending core classes]]
+* [[Extending and Replacing Core Classes]]
