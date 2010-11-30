@@ -23,7 +23,7 @@ Methods that can be requested through the URL are prefixed with "action_", this 
 ### Using more parameters from the URL
 Let say we also have the following method in our Controller_Example:
 ```php
-	public function name_to_upper($name, $name_2)
+	public function action_name_to_upper($name, $name_2)
 	{
 		$data['name'] = strtoupper($name);
 		$data['name_2'] = strtoupper($name_2);
