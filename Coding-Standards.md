@@ -246,47 +246,6 @@ $array = array(1, 2, 3, 4);
 $array['my_index'] = 'something';
 for ($i = 0; $i < $max; $i++)
 ```
-
-###Control Structures
-
-Control structures such as if, for, foreach, and etc must have braces on a new line and have the same indentation as its structure.
-
-```php
-if ($arg === true)
-{
-    //do something here
-}
-elseif ($arg === null)
-{
-    //do something else here
-}
-else
-{
-  //catch all do something here
-}
-foreach ($array as $key => $value)
-{
-    //loop here
-}
-for ($i = 0; $i < $max; $i++)
-{
-    //loop here
-}
-while ($i < $max)
-{
-    //loop here
-}
-switch ($var) 
-{
-    case 'value1':
-         //do something here
-    break;
-    default :
-         //do something here 
-    break;
-}
-```
-
 ###Concatenation
 
 String concatenation should not contain spaces around the joined parts
