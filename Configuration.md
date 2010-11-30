@@ -35,8 +35,8 @@ The `config.php` file contains the majority of the config options and below is a
 * log_path = The path to your logs folder. The default is `APPPATH.'logs/'`
 * security = Allows you to setup csrf protection
 * packages = These packages are loaded on Fuel's startup.  You can specify them in the following manner:
-```php¬
- ..array('auth'); // This will assume the packages are in PKGPATH
+```php
+array('auth'); // This will assume the packages are in PKGPATH
 ```
 Use this format to specify the path to the package explicitly
 ```php
