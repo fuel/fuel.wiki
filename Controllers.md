@@ -4,7 +4,7 @@
 Controllers are classes that can be reached through the URL and take care of handling the request. A controller calls models and other classes to fetch the information and finally will pass everything to a view for output. If a URL like `www.yoursite.com/example/index` is requested, the first segment will be which controller is called ("example") and the second which method of that controller is called ("index").
 
 ## Creating a controller
-In Fuel Controllers are put in the `fuel/classes/controller` directory. They should (but don't have to) extend the Controller\Base class and are prefixed by default by "Controller_". Below is an example of the controller "example":
+In Fuel Controllers are put in the `fuel/app/classes/controller` directory. They should (but don't have to) extend the Controller\Base class and are prefixed by default by "Controller_". Below is an example of the controller "example":
 ```php
 namespace Fuel\Application;
 
