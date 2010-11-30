@@ -38,7 +38,7 @@ You can also put a controller in a subdirectory like `fuel/app/classes/controlle
 ## Special controller methods
 
 ### index()
-This method will be callend if the controller is called without a second parameter. In the above example `www.yoursite.com/example/index` will be the same as  `www.yoursite.com/example`.
+This method will be called if the controller is called without a second parameter. In the above example `www.yoursite.com/example/index` will be the same as  `www.yoursite.com/example`.
 
 ### before()
 This method will be executed **before** the method from the URL is called on your controller, even if that method turns out not to exist.
