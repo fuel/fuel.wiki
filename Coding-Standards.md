@@ -153,7 +153,7 @@ function my_function($arg = null)
 The structure keywords such as if, for, foreach, while, switch should be followed by a space as should parameter/argument lists and values.  Braces should be placed on a new line, and break should have the same tab as its case.
 
 ```php
-if ($arg === true )
+if ($arg === true)
 {
     //do something here
 }
