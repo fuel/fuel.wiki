@@ -1,18 +1,18 @@
 What the branches for Fuel mean and what commit/pull-request should go where.
 
-## Master
+## master
 * Contains the latest release
 * Bugfixes
 * Hotfixes
 * Tweaks
 
-## Develop
+## develop
 * Continuous dev work towards the next release
 * All master fixes should be synced up with develop when possible
 
-## Version {number}
+## version/{number}
 * The "master" branch for an older release
 
-## Feature {name}
+## feature/{name}
 * Contains just commits for a specific new feature, **nothing more**
 * Based on develop branch
