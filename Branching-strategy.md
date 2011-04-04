@@ -1,3 +1,5 @@
+What the branches for Fuel mean and what commit/pull-request should go where.
+
 ## Master
 * Contains the latest release
 * Bugfixes
