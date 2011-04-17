@@ -1,4 +1,4 @@
-We use the Git Flow branching model, which is described in detail here: [[http://nvie.com/posts/a-successful-git-branching-model/]].
+We use the Git Flow branching model, which is described in detail here: [[http://nvie.com/posts/a-successful-git-branching-model/]]. See it in action with this great walkthrough video by Mark Derricutt: [[http://vimeo.com/16018419]].
 
 We strictly follow this model and strongly encourage the use of the Git-Flow extension.  Installation instructions can be found here: [[https://github.com/nvie/gitflow]].
 
