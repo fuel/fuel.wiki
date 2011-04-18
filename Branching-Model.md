@@ -30,7 +30,7 @@ This will create a branch named "feature/foo" which you develop and commit on.  
 * No branch is ever merged into this branch except for on a release
 
 ### develop
-* Continuos development of the next version is done on this branch
+* Continuous development of the next version is done on this branch
 
 ### feature/{name}
 * Branched off of develop
