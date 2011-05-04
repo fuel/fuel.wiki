@@ -1,4 +1,4 @@
-With 1.0 coming up for release very soon, I want to begin planning out the roadmap for after 1.0 is released.  This is not meant to imply that the NEXT version should have these features, but somethings we should consider for future versions.
+With 1.0.0 coming up for release very soon, I want to begin planning out the roadmap for after this first stable release.  This is not meant to imply that the NEXT version should have these features, but somethings we should consider for future versions.
 
 This document is broken up into sections, which are either separate classes or parts of the framework.  If you edit this, please make sure to mark your edits/comments with your name.
 
