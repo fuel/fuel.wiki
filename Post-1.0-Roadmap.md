@@ -1,4 +1,4 @@
-With 1.0 coming up for release very soon, I want to begin planning out the roadmap for after 1.0 is released.
+With 1.0 coming up for release very soon, I want to begin planning out the roadmap for after 1.0 is released.  This is not meant to imply that the NEXT version should have these features, but somethings we should consider for future versions.
 
 This document is broken up into sections, which are either separate classes or parts of the framework.  If you edit this, please make sure to mark your edits/comments with your name.
 
@@ -28,7 +28,7 @@ These would be some major changes, but I think it would benefit the framework:
 
 This is pure theory right now.  Not 100% on how to implement it.
 
-Would like classes to be able to cascade through namespaces, which having the "final" class (i.e. the core class) use the extended/overridden class when making cross-class calls.  I know this probably doesn't make much sense, I will expand on this.
+Would like classes to be able to cascade through namespaces, while having the "final" class (i.e. the core class) use the extended/overridden class when making cross-class calls.  I know this probably doesn't make much sense, I will expand on this.
 
 ## Router
 
