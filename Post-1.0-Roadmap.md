@@ -16,13 +16,13 @@ These would be some major changes, but I think it would benefit the framework:
 * Become compliant with PSR-0.  This basically means that file names are the same case as Class names.  See here <http://groups.google.com/group/php-standards/web/psr-0-final-proposal>
 * Provide backwards compatibility (but throw deprecated warning in development) for 2 versions.
 * Use this for the "cascading file system" for classes...no longer dependent on Fuel::find_file().
-* Rename class to Fuel\Core\ClassLoader.
+* Rename class to Fuel\\Core\\ClassLoader.
 
 ## Namespaces (eventually)
 
 * Go fully namespaced (people will just need to learn).
 * Cascading Class System (new) will be dependent on the namespaces.
-* Use new namespaces: Fuel\Core, Fuel\Core\Http, Fuel\Core\Session, etc.
+* Use new namespaces: Fuel\\Core, Fuel\\Core\\Http, Fuel\\Core\\Session, etc.
 
 ## Cascading Class System
 
