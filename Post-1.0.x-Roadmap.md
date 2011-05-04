@@ -52,7 +52,7 @@ Fuel\Core\Routing\Router::init(function ($router) {
 
 This would allow us to do things like awesome reverse routing.
 
-## Oil
+## Package Management
 
 We'll be making some big improvements to Oil that mainly revolve around Packages. Right now to install a package you have to list the source in the packages config file or hope we have forked it on our GitHub profile. 
 
