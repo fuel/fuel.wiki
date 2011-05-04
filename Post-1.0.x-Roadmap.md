@@ -52,5 +52,14 @@ Fuel\Core\Routing\Router::init(function ($router) {
 
 This would allow us to do things like awesome reverse routing.
 
+## Oil
+
+We'll be making some big improvements to Oil that mainly revolve around Packages. Right now to install a package you have to list the source in the packages config file or hope we have forked it on our GitHub profile. 
+
+A new package manager "Cells" (Fuel Cells? Geddit?) has been developed which will allow any users to sign up (or login with their forum username/password) and add a package via an interface which associates itself with a Git/Mercurial repository and a version. Then these packages are all searchable and installable via Oil:
+
+    $ oil cells search simp
+    simplepie 1.1 - A simple pie library
+
 
 ## More to come...
