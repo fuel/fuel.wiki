@@ -4,7 +4,8 @@ This document is broken up into sections, which are either separate classes or p
 
 ## Configuration
 
-*Earliest inclusion: 1.x*
+*Earliest inclusion: 1.x*  
+*By: @dhorrigan*
 
 (Dan) Currently we have a LOT of configuration options...which is good.  However, they are a little confusing in some areas.  I would like to clean this up a bit by doing the following (in no particular order):
 
@@ -13,7 +14,8 @@ This document is broken up into sections, which are either separate classes or p
 
 ## Autoloader
 
-*Earliest inclusion: 2.0*
+*Earliest inclusion: 2.0*  
+*By: @dhorrigan*
 
 These would be some major changes, but I think it would benefit the framework:
 
@@ -24,7 +26,8 @@ These would be some major changes, but I think it would benefit the framework:
 
 ## Namespaces (eventually)
 
-*Earliest inclusion: 2.0*
+*Earliest inclusion: 2.0*  
+*By: @dhorrigan*
 
 * Go fully namespaced (people will just need to learn).
 * Cascading Class System (new) will be dependent on the namespaces.
@@ -32,7 +35,8 @@ These would be some major changes, but I think it would benefit the framework:
 
 ## Cascading Class System
 
-*Earliest inclusion: (unknown)*
+*Earliest inclusion: (unknown)*  
+*By: @dhorrigan*
 
 This is pure theory right now.  Not 100% on how to implement it.
 
@@ -40,7 +44,8 @@ Would like classes to be able to cascade through namespaces, while having the "f
 
 ## Router
 
-*Earliest inclusion: 2.0*
+*Earliest inclusion: 2.0*  
+*By: @dhorrigan*
 
 Completely re-vamp the router.  Make it more powerful by having defaults for parameters and such.  Make this more OOP based instead of just arrays.  This will allow a lot more flexibility.  Here is an example...not functional obviously:
 
@@ -64,7 +69,8 @@ This would allow us to do things like awesome reverse routing.
 
 ## Package Management
 
-*Earliest release: post 1.0*
+*Earliest release: post 1.0*  
+*By: @philsturgeon*
 
 We'll be making some big improvements to Oil that mainly revolve around Packages. Right now to install a package you have to list the source in the packages config file or hope we have forked it on our GitHub profile. 
 
@@ -75,7 +81,8 @@ A new package manager "Cells" (Fuel Cells? Geddit?) has been developed which wil
 
 ## Replace the ORM activerecord implementation with a DataMapper one
 
-*Earliest inclusion: 2.0*
+*Earliest inclusion: 2.0*  
+*By: @jschreuder*
 
 The reason is that the DataMapper pattern works with actual models instead of "fake" ones and separates logic & data. Which has a couple of advantages:
 
