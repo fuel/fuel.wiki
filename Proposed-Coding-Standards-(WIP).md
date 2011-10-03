@@ -130,6 +130,61 @@ These proposed coding standards would take effect in version 2.0.
         * Add one space before the opening parenthesis of a keyword or function prototype (if,
           while, switch, etc.).
 
+## Braces
+
+    Classes and Interfaces
+
+        Braces should always be on their own line.
+
+        Examples
+
+            // Correct
+            class Foo
+            {
+                
+            }
+
+            // Correct
+            interface FooBar
+            {
+                
+            }
+
+            // Incorrect
+            class Baz {
+                
+            }
+
+    Namespaces
+
+        You should never use braces for namespaces.  There should never be more than one namespace
+        per file.
+
+    Control Structures
+
+        You should *always* use braces for all control structures...even when they are optional.
+        This allows you to add lines to any control structure without worrying about the braces.  It
+        also helps you clearly see where they begin and end.
+
+        Braces should always be on their own line.
+
+        Examples
+
+            // Correct
+            if ($foo == $bar)
+            {
+                return $foo;
+            }
+
+            // Incorrect
+            if ($foo == $bar) {
+                return $foo;
+            }
+
+            // Incorrect
+            if ($foo == $bar)
+                return $foo;
+
 ## Names
 
     Files
@@ -157,7 +212,7 @@ These proposed coding standards would take effect in version 2.0.
 
     Classes
 
-        Class names should use a combination of PascalCase and underscore separated separated words.
+        Class names should use a combination of PascalCase and underscore separated words.
         Underscores are turned into directory separators in the autoloader.
 
         Examples
@@ -177,10 +232,15 @@ These proposed coding standards would take effect in version 2.0.
             {
             }
 
-    Functions/Methods
+    Functions and Methods
+
+        Names should be as short as possible, while still being descriptive.  Be concise.
 
         Use underscore separated method and function names.  camelCase is not allowed, unless it is
         required by PHP (e.g. implementing the ArrayAccess interface).
+
+        You should rarely use a underscore at the beginning of a function or method name, unless
+        required by PHP or the framework.
 
         Examples
 
@@ -194,6 +254,10 @@ These proposed coding standards would take effect in version 2.0.
             {
             }
 
-    Class Parameters, Variables
+    Parameters and Variables
 
-        Use the same naming convention as a function/method.
+        Parameters and variable names should be as concise as possible.  They should clearly state
+        what values they hold, without being overly descriptive.
+
+        They should follow the same naming convetions as Functions and methods.  No camelCase
+        allowed.
