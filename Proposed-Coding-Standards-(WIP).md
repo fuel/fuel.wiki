@@ -128,3 +128,78 @@ function calls and prototypes:
 * Do not put spaces after an opening parenthesis or before a closing one.
 * Add one space on both sides of all operators (and, or, &&, ||, =, ==, !=, !, etc.).
 * Add one space before the opening parenthesis of a keyword or function prototype (if, while, switch, etc.).
+
+### Names
+
+#### Files
+
+* **Class File**: Should be the same case as the class name (e.g. class FooBar should be FooBar.php)
+* **View File**: Should be all lower case (e.g. list.php).
+* **Config File**: Should be all lower case (e.g. config.php).
+
+#### Namespaces
+
+Use PascalCase for namespace names.  Underscores are acceptable as well, but should be used sparingly.
+
+#####
+```php
+<?php
+
+// Correct
+namespace MongoDb;
+
+// Correct
+namespace FooBar\Baz;
+
+// Incorrect
+namespace foo\bar;
+```
+
+#### Classes
+
+Class names should use a combination of PascalCase and underscore separated separated words.  Underscores are turned into directory separators in the autoloader.
+
+##### Examples
+
+```php
+<?php
+
+// Correct
+class Database_Connection
+{
+}
+
+// Correct
+class ViewModel
+{
+}
+
+// Incorrect
+class foo
+{
+}
+```
+
+#### Functions/Methods
+
+Use underscore separated method and function names.  camelCase is not allowed, unless it is required by PHP (e.g. implementing the ArrayAccess interface).
+
+##### Examples
+
+```php
+<?php
+
+// Correct
+function foo_bar()
+{
+}
+
+// Incorrect
+function fooBar()
+{
+}
+```
+
+#### Class Parameters, Variables
+
+Use the same naming convention as a function/method.
