@@ -26,6 +26,10 @@ These proposed coding standards would take effect in version 2.0.
 
 ## Whitespace
 
+    Trailing White Space
+
+        You should never have any trailing whitespace...ever.
+
     Indentation
 
         Use 4 spaces per indentation level.
