@@ -32,7 +32,10 @@ These proposed coding standards would take effect in version 2.0.
 
     Indentation
 
-        Use 4 spaces per indentation level.
+        Use 1 tab character per indentation level.
+
+        Alignment should be done using spaces.  So you would tab in to the current
+        indentation level, then use spaces to align everything.
 
         Continuation lines should be aligned vertically with the parenthesis, braces or
         brackets on the continued line, or using a hanging indent.  When using a
@@ -74,8 +77,8 @@ These proposed coding standards would take effect in version 2.0.
 
     Tabs or Spaces?
 
-        You should never mix tabs and spaces.  If you are modifing code that uses tabs,
-        then use tabs.  However, for new PHP documents, use spaces.
+        You should never mix tabs and spaces.  If you are modifing code that uses spaces,
+        then use spaces.  However, for new PHP documents, use tabs.
 
         Basically, be consistent.  Consistency is more important than sticking to the
         standards when modifying an existing project, file, class, or function.
