@@ -1,205 +1,194 @@
+
 ## File Format
 
-### File Extension
+    File Extension
 
-You should always use the '.php' file extension for all PHP files.  The only
-exception is view files when using the Parser package.  In that case, you use
-the designated extension for your selected parser driver.
+        You should always use the '.php' file extension for all PHP files.  The only
+        exception is view files when using the Parser package.  In that case, you use
+        the designated extension for your selected parser driver.
 
-### Encoding
+    Encoding
 
-All files should be UTF-8 encoded, *without* the BOM.
+        All files should be UTF-8 encoded, *without* the BOM.
 
-### Line Endings
+    Line Endings
 
-Always use the LF character to end lines.  Do not use CRLF.
+        Always use the LF character to end lines.  Do not use CRLF.
 
-### Closing PHP Tag (?>)
+    Closing PHP Tag (?>)
 
-When a file contains nothing but PHP code, the closing tag should be left off.
-This reduces the chances of stray white-space causing output issues.
+        When a file contains nothing but PHP code, the closing tag should be left off.
+        This reduces the chances of stray white-space causing output issues.
 
-In lue of a closing tag, make sure that the file ends with a line break.  There
-should be nothing contained on the last line of the file.
+        In lue of a closing tag, make sure that the file ends with a line break.  There
+        should be nothing contained on the last line of the file.
 
 ## Whitespace
 
-### Indentation
+    Indentation
 
-Use 4 spaces per indentation level.
+        Use 4 spaces per indentation level.
 
-Continuation lines should be aligned vertically with the parenthesis, braces or
-brackets on the continued line, or using a hanging indent.  When using a
-hanging indent there should be no parameters on the continued line, and you
-should use more indentation to clearly define that the code belongs to the
-previous line.
+        Continuation lines should be aligned vertically with the parenthesis, braces or
+        brackets on the continued line, or using a hanging indent.  When using a
+        hanging indent there should be no parameters on the continued line, and you
+        should use more indentation to clearly define that the code belongs to the
+        previous line.
 
-#### Examples
+        Examples
 
-```php
-<?php
-// Correct
-function super_long_function_name($var_one, $var_two, $var_three
-                                  $var_four, $var_five)
-{
-    echo $var1;
-}
+            // Correct
+            function super_long_function_name($var_one, $var_two, $var_three
+                                              $var_four, $var_five)
+            {
+                echo $var1;
+            }
 
-// Correct
-function super_long_function_name(
-    $var_one, $var_two, $var_three
-    $var_four, $var_five)
-{
-    echo $var1;
-}
+            // Correct
+            function super_long_function_name(
+                $var_one, $var_two, $var_three
+                $var_four, $var_five)
+            {
+                echo $var1;
+            }
 
-// Incorrect
-function super_long_function_name($var_one, $var_two, $var_three
-    $var_four, $var_five)
-{
-    echo $var1;
-}
+            // Incorrect
+            function super_long_function_name($var_one, $var_two, $var_three
+                $var_four, $var_five)
+            {
+                echo $var1;
+            }
 
-// Incorrect
-function super_long_function_name(
-$var_one, $var_two, $var_three
-$var_four, $var_five)
-{
-    echo $var1;
-}
-```
+            // Incorrect
+            function super_long_function_name(
+            $var_one, $var_two, $var_three
+            $var_four, $var_five)
+            {
+                echo $var1;
+            }
 
-### Tabs or Spaces?
+    Tabs or Spaces?
 
-You should never mix tabs and spaces.  If you are modifing code that uses tabs,
-then use tabs.  However, for new PHP documents, use spaces.
+        You should never mix tabs and spaces.  If you are modifing code that uses tabs,
+        then use tabs.  However, for new PHP documents, use spaces.
 
-Basically, be consistent.  Consistency is more important than sticking to the
-standards when modifying an existing project, file, class, or function.
+        Basically, be consistent.  Consistency is more important than sticking to the
+        standards when modifying an existing project, file, class, or function.
 
-### Maximum Line Length
+    Maximum Line Length
 
-Limit all lines to a maximum of 80 characters.
+        Limit all lines to a maximum of 100 characters.
 
-This helps with readability...no one likes scrolling left or right.  Sometimes
-it is hard to avoid long lines.  However, you can often keep lines short by
-simply wrapping expressions contained in parenthesis.  This includes (but not
-limited to): control structures (for, while, etc), function/method calls,
-ternary operators, etc.
+        This helps with readability...no one likes scrolling left or right.  Sometimes
+        it is hard to avoid long lines.  However, you can often keep lines short by
+        simply wrapping expressions contained in parenthesis.  This includes (but not
+        limited to): control structures (for, while, etc), function/method calls,
+        ternary operators, etc.
 
-When splitting any expression that has binary operators (==, !=, <, >, and, or, etc),
-the line break should come *after* the operator.  Same is held true for the
-ternary operators.
+        When splitting any expression that has binary operators (==, !=, <, >, and, or, etc),
+        the line break should come *after* the operator.  Same is held true for the
+        ternary operators.
 
-#### Examples
+        Examples
 
-```php
-<?php
-// Correct
-if ($width == 0 and $height == 0 and
-    $color_depth == 256 and $debug == false)
-{
-    echo "Sure...";
-}
+            // Correct
+            if ($width == 0 and $height == 0 and
+                $color_depth == 256 and $debug == false)
+            {
+                echo "Sure...";
+            }
 
-// Incorrect
-if ($width == 0 and $height == 0
-    and $color_depth == 256 and $debug == false)
-{
-    echo "Sure...";
-}
-```
+            // Incorrect
+            if ($width == 0 and $height == 0
+                and $color_depth == 256 and $debug == false)
+            {
+                echo "Sure...";
+            }
 
-### Blank Lines
+    Blank Lines
 
-A single blank line should be used to used to seperate functions, methods, and
-classes.  There should also be a blank line before and after a namespace
-declaration, and before and after a set of `use` calls.
+        A single blank line should be used to used to seperate functions, methods, and
+        classes.  There should also be a blank line before and after a namespace
+        declaration, and before and after a set of `use` calls.
 
-You should always add a blank line before return statements, unless the return
-statement is the only line in the code block.
+        You should always add a blank line before return statements, unless the return
+        statement is the only line in the code block.
 
-### Spacing
+    Spacing
 
-The following rules apply when using spaces in control structures,
-function calls and prototypes:
+        The following rules apply when using spaces in control structures,
+        function calls and prototypes:
 
-* Add a single space after each comma delimiter.
-* Do not put spaces after an opening parenthesis or before a closing one.
-* Add one space on both sides of all operators (and, or, &&, ||, =, ==, !=, !, etc.).
-* Add one space before the opening parenthesis of a keyword or function prototype (if, while, switch, etc.).
+        * Add a single space after each comma delimiter.
+        * Do not put spaces after an opening parenthesis or before a closing one.
+        * Add one space on both sides of all operators (and, or, &&, ||, =, ==, !=, !, etc.).
+        * Add one space before the opening parenthesis of a keyword or function prototype (if,
+          while, switch, etc.).
 
-### Names
+## Names
 
-#### Files
+    Files
 
-* **Class File**: Should be the same case as the class name (e.g. class FooBar should be FooBar.php)
-* **View File**: Should be all lower case (e.g. list.php).
-* **Config File**: Should be all lower case (e.g. config.php).
+        * Class File: Should be the same case as the class name (e.g. class FooBar should be
+          FooBar.php)
+        * View File: Should be all lower case (e.g. list.php).
+        * Config File: Should be all lower case (e.g. config.php).
 
-#### Namespaces
+    Namespaces
 
-Use PascalCase for namespace names.  Underscores are acceptable as well, but should be used sparingly.
+        Use PascalCase for namespace names.  Underscores are acceptable as well, but should be used
+        sparingly.
 
-#####
-```php
-<?php
+        Examples
 
-// Correct
-namespace MongoDb;
+            // Correct
+            namespace MongoDb;
 
-// Correct
-namespace FooBar\Baz;
+            // Correct
+            namespace FooBar\Baz;
 
-// Incorrect
-namespace foo\bar;
-```
+            // Incorrect
+            namespace foo\bar;
 
-#### Classes
+    Classes
 
-Class names should use a combination of PascalCase and underscore separated separated words.  Underscores are turned into directory separators in the autoloader.
+        Class names should use a combination of PascalCase and underscore separated separated words.
+        Underscores are turned into directory separators in the autoloader.
 
-##### Examples
+        Examples
 
-```php
-<?php
+            // Correct
+            class Database_Connection
+            {
+            }
 
-// Correct
-class Database_Connection
-{
-}
+            // Correct
+            class ViewModel
+            {
+            }
 
-// Correct
-class ViewModel
-{
-}
+            // Incorrect
+            class foo
+            {
+            }
 
-// Incorrect
-class foo
-{
-}
-```
+    Functions/Methods
 
-#### Functions/Methods
+        Use underscore separated method and function names.  camelCase is not allowed, unless it is
+        required by PHP (e.g. implementing the ArrayAccess interface).
 
-Use underscore separated method and function names.  camelCase is not allowed, unless it is required by PHP (e.g. implementing the ArrayAccess interface).
+        Examples
 
-##### Examples
+            // Correct
+            function foo_bar()
+            {
+            }
 
-```php
-<?php
+            // Incorrect
+            function fooBar()
+            {
+            }
 
-// Correct
-function foo_bar()
-{
-}
+    Class Parameters, Variables
 
-// Incorrect
-function fooBar()
-{
-}
-```
-
-#### Class Parameters, Variables
-
-Use the same naming convention as a function/method.
+        Use the same naming convention as a function/method.
