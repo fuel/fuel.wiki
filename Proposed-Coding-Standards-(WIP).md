@@ -28,7 +28,7 @@ These proposed coding standards would take effect in version 2.0.
 
     Trailing White Space
 
-        You should never have any trailing whitespace...ever.
+        You should never have any trailing whitespace at the end of a line...ever.
 
     Indentation
 
