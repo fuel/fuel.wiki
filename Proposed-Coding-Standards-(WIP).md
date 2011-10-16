@@ -329,7 +329,7 @@ the Package (usually Fuel) and the Subpackage (Core, or similar).
      * @author     Fuel Development Team
      * @license    MIT License
      * @copyright  2010 - 2011 Fuel Development Team
-     * @link       http://fuelphp.com
+     * @link       http://fuelphp.com/docs/classes/arr.html
      */
 
     namespace Fuel\Core;
