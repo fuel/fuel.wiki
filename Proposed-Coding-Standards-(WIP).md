@@ -344,50 +344,51 @@ the Package (usually Fuel) and the Subpackage (Core, or similar).
     class Arr
     {
 
-    /**
-     * Gets a dot-notated key from an array, with a default value if it does
-     * not exist.
-     *
-     * <code>
-     * Arr::get('foo.bar', $data);
-     * </code>
-     *
-     * @param   array   The search array
-     * @param   mixed   The dot-notated key or array of keys
-     * @param   string  The default value
-     * @return  mixed
-     */
-    public static function get($array, $key, $default = null)
-    {
-        if ( ! is_array($array) or $array instanceof \ArrayAccess)
+        /**
+         * Gets a dot-notated key from an array, with a default value if it does
+         * not exist.
+         *
+         * <code>
+         * Arr::get('foo.bar', $data);
+         * </code>
+         *
+         * @param   array   The search array
+         * @param   mixed   The dot-notated key or array of keys
+         * @param   string  The default value
+         * @return  mixed
+         */
+        public static function get($array, $key, $default = null)
         {
-            throw new \InvalidArgumentException('First parameter must be an array or ArrayAccess object.');
-        }
+            if ( ! is_array($array) or $array instanceof \ArrayAccess)
+            {
+                throw new \InvalidArgumentException('First parameter must be an array or ArrayAccess object.');
+            }
 
-        if (is_null($key))
-        {
+            if (is_null($key))
+            {
+                return $array;
+            }
+
+            if (is_array($key))
+            {
+                $return = array();
+                foreach ($key as $k)
+                {
+                    $return[$k] = static::get($array, $k, $default);
+                }
+                return $return;
+            }
+
+            foreach (explode('.', $key) as $key_part)
+            {
+                if ( ! is_array($array) or ! array_key_exists($key_part, $array))
+                {
+                    return \Fuel::value($default);
+                }
+
+                $array = $array[$key_part];
+            }
+
             return $array;
         }
-
-        if (is_array($key))
-        {
-            $return = array();
-            foreach ($key as $k)
-            {
-                $return[$k] = static::get($array, $k, $default);
-            }
-            return $return;
-        }
-
-        foreach (explode('.', $key) as $key_part)
-        {
-            if ( ! is_array($array) or ! array_key_exists($key_part, $array))
-            {
-                return \Fuel::value($default);
-            }
-
-            $array = $array[$key_part];
-        }
-
-        return $array;
     }
