@@ -12,4 +12,4 @@ Contributors
 ------------
 
 * [Daniel Petrie](http://github.com/dlpetrie) ([Cartalyst](http://github.com/cartalyst)) - Added migration support for Modules and Packages.
-* [Ben Corlett](http://github.com/bencorlett) ([@ben_corlett](http://www.twitter.com/ben_corlett)) - All sorts of various little contributions here and there
+* [Ben Corlett](http://github.com/bencorlett) ([@ben_corlett](http://www.twitter.com/ben_corlett)) - All sorts of various little contributions here and there, Date class fixes, Orm enhancements etc...
