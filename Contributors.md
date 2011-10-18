@@ -11,4 +11,4 @@ If you made multiple contributions, add yourself only once, just list all of you
 Contributors
 ------------
 
-* [Daniel Petrie](http://github.com/dlpetrie) - Added migration support for Modules and Packages.
+* [Daniel Petrie](http://github.com/dlpetrie) ([Cartalyst](http://github.com/cartalyst)) - Added migration support for Modules and Packages.
