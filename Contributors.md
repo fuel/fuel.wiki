@@ -4,6 +4,10 @@ Add Yourself
 ------------
 Add your name to the list with your GitHub username and what you contributed (keep it brief).  If you wish you can include your Twitter username.
 
+If you made multiple contributions, add yourself only once, just list all of your contributions.
+
+**Note:** We _will_ check all contribution claims.
+
 Contributors
 ------------
 
