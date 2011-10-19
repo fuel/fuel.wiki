@@ -15,3 +15,4 @@ Contributors
 * [Ben Corlett](http://github.com/bencorlett) ([@ben_corlett](http://www.twitter.com/ben_corlett)) - All sorts of various little contributions here and there, Date class fixes, Orm enhancements etc...
 * [Mior Muhammad Zaki](http://github.com/crynobone) ([@crynobone](http://twitter.com/crynobone)) - A few bugfixes, enable Oil to generate with --orm and enable Oil to generate config files.
 * [Abdelrahman Mahmoud](https://github.com/abdelm) ([@abdel_m](http://twitter.com/abdel_m)) - Original Url & Pagination classes, few bug fixes & some other contributions.
+* [Ray Clanan](https://github.com/rclanan) - Spell checks
