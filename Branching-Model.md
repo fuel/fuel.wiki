@@ -1,16 +1,14 @@
-We use the Git Flow branching model, which is described in detail here: [[http://nvie.com/posts/a-successful-git-branching-model/]]. See it in action with this great walkthrough video by Mark Derricutt: [[http://vimeo.com/16018419]].
+We use a branching model based on Git Flow, which is described in detail here: [[http://nvie.com/posts/a-successful-git-branching-model/]]. See it in action with this great walkthrough video by Mark Derricutt: [[http://vimeo.com/16018419]].
 
-We strictly follow this model and strongly encourage the use of the Git-Flow extension.  Installation instructions can be found here: [[https://github.com/nvie/gitflow]].
-
-Basically, what this all means is that we have 2 primary branches: master and develop.  These branches will always be there.  No development is **ever** done on master.
+Basically, what this all means is that we have 2 primary branches per released version: {version}/master and {version}/develop.  These branches will always be there.  No development is **ever** done on master. There will be no separate branches for maintenance or hotfix releases, they will be based on the develop and master branches for that particular version.
 
 ## Pull Requests
 
-All pull requests must be done using the **develop** branch.  Any pull request sent not on this branch, will be rejected.
+All pull requests must be done using the current **develop** branch.  Any pull request sent not on this branch, will be rejected. If the pull request is about a bug fix on the current release, we might backport it to a previous **develop** branch to release a bugfix release.
 
 ## Basic Workflow
 
-Basically, you just develop on the develop branch and that is it.
+Basically, you just develop on the latest develop branch and that is it.
 
 ## Major Feature Workflow
 
@@ -24,13 +22,19 @@ This will create a branch named "feature/foo" which you develop and commit on.  
 
 ## Branch Types
 
-### master
-* Always at the latest release
+### develop
+* Continuous development is done on this branch
+* It contains code for the upcoming release
+
+### {version}/master
+* Contains the release code branch
 * No commits are ever done directly on this branch
 * No branch is ever merged into this branch except for on a release
 
-### develop
-* Continuous development of the next version is done on this branch
+### {version}/develop
+* Contains the release code branch
+* Bugfixes for released versions will be applied to this branch
+* Will be merged with the existing {version}/master for a maintenance release
 
 ### feature/{name}
 * Branched off of develop
@@ -39,12 +43,6 @@ This will create a branch named "feature/foo" which you develop and commit on.  
 * These may be pushed to GitHub for on going development
 
 ### hotfix/{name}
-* Branched off of master
-* Merged back to master and develop upon completion, then deleted
-* Upon merge with master, you create a release branch (see below) and follow that flow
-* Contain hotfixes on the current release.
-
-### release/{name}
 * Branched off of develop
-* Merged back to develop and master, deleted then tag master
-* Used for release preparation (e.g. changing version number)
+* Merged back to develop upon completion, then deleted
+* Contain hotfixes on the current release
