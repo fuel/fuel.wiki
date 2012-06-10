@@ -27,12 +27,12 @@ This will create a branch named "feature/foo" which you develop and commit on.  
 * It contains code for the upcoming release
 
 ### {version}/master
-* Contains the release code branch
+* Contains the released code branch
 * No commits are ever done directly on this branch
 * No branch is ever merged into this branch except for on a release
 
 ### {version}/develop
-* Contains the release code branch
+* Contains the code branch (to be) released
 * Bugfixes for released versions will be applied to this branch
 * Will be merged with the existing {version}/master for a maintenance release
 
