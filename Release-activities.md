@@ -1,0 +1,21 @@
+Steps to execute when releasing a new version of FuelPHP
+
+## Github activities:
+1. Go through all code, and remove everything marked as deprecated for the new version. If not marked with a version or not removed, mark it for removal in the next version.
+2. Run all unit tests defined on the current develop branch, validate and make corrections if needed.
+3. Create the changelog, or complete it, based on the commit logs.
+4. Branch the current develop to master for all framework repo's (fuel, core, docs, auth, oil, orm, email, parser).
+5. Add the changelog to fuel/fuel CONTRIBUTING.md in the new master repo.
+9. Remove the '-dev' suffix from the Fuel::$version and the Docs version number in master.
+7. Create a fuelphp-version zip file from master, and upload it to github (fuel/fuel downloads).
+8. Branch the current develop to the new develop, make the new develop repo's current.
+9. Bump the Fuel::$version and the Docs version number.
+
+## website activities:
+
+1. Create a new blog post for the new release.
+2. Verify and update contributer info on the about page.
+3. Check and update the features page if needed.
+4. Update docs.fuelphp.com and dev-docs.fuelphp.com.
+5. Bump the current release version in Pyro variables to 1.2, and update the link to the zip.
+6. Make the release blog page public and announce it to the world!
