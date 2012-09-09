@@ -19,3 +19,4 @@ Steps to execute when releasing a new version of FuelPHP
 4. Update docs.fuelphp.com and dev-docs.fuelphp.com.
 5. Bump the current release version in Pyro variables, and update the link to the zip.
 6. Make the release blog page public and announce it to the world!
+7. Send out a tweet...
