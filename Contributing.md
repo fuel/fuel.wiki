@@ -121,7 +121,7 @@ keep in mind:
     repository containing the documentation for your change if applicable.
 5.  Write good commit messages (no "Some changes" type messages please).
 
-### Submitting your Contribu
+### Submitting your Contribution
 
 After you are done making all of your changes, you need to push them up to
 your Fork on GitHub, but *first* you need to update your branch with any
