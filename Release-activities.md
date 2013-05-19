@@ -6,6 +6,7 @@ Steps to execute when releasing a new version of FuelPHP
 3. Create the changelog, or complete it, based on the commit logs.
 4. Branch the current develop to master for all framework repo's (fuel, core, docs, auth, oil, orm, email, parser).
 5. Add the changelog to fuel/fuel CONTRIBUTING.md in the new master repo.
+6. Add the new version to the docs download page.
 9. Remove the '-dev' suffix from the Fuel::$version and the Docs version number in master.
 7. Create a fuelphp-version zip file from master, and upload it to ~~github (fuel/fuel downloads)~~ the website.
 8. Branch the current develop to the new develop, make the new develop repo's current.
