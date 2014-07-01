@@ -54,17 +54,17 @@ By doing this you certify the below:
 #### Quick Tip
 
 If you would like to Sign-Off on all of your commits automatically (not
-recommended unless you are 100% sure).  To do this, you can simply alias
-`git commit` to include the option:
+recommended unless you are 100% sure).  To do this, you can simply create
+an alias for `git commit -s`:
 
-    $ git config --global alias.commit 'commit -s'
+    $ git config --global alias.cs 'commit -s'
 
 If you wish to only include this for your current repository, simply leave
 the `--global` option off:
 
-    $ git config alias.commit 'commit -s'
+    $ git config alias.cs 'commit -s'
 
-Now all of your commits will have the Sign-Off line.
+Now you can Sign-Off on all of your commits if you commit with `git cs`.
 
 Creating and Submitting Contributions
 -------------------------------------
@@ -110,14 +110,14 @@ keep in mind:
     The best way to do this is to make a branch off of the current version's
     `develop` branch:
 
-        $ git checkout BRANCH_NAME 1.5/develop
+        $ git checkout BRANCH_NAME 1.8/develop
 
     **Note:** If the contribution is submitted to the wrong branch, you will
     be asked to re-submit on the correct branch.
 
 2.  Ensure you follow the FuelPHP Coding Standards.
 3.  Unit Tests should be submitted with the contribution if applicable.
-4.  A separate complimentary contribution should be submitted to the `docs`
+4.  A separate complimentary contribution should be submitted to the `doc`
     repository containing the documentation for your change if applicable.
 5.  Write good commit messages (no "Some changes" type messages please).
 
@@ -130,16 +130,16 @@ changes from the original repository.
 When updating your branch, you should use `rebase` and not merge in the
 changes:
 
-1.  Update your `1.5/develop` branch with changes from `upstream`:
+1.  Update your `1.8/develop` branch with changes from `upstream`:
 
-        $ git checkout 1.5/develop
+        $ git checkout 1.8/develop
         $ git fetch upstream
-        $ git merge upstream/1.5/develop
+        $ git merge upstream/1.8/develop
 
-2.  Rebase your branch with the `1.5/develop` branch:
+2.  Rebase your branch with the `1.8/develop` branch:
 
         $ git checkout BRANCH_NAME
-        $ git rebase 1.5/develop
+        $ git rebase 1.8/develop
 
     You may get merge conflicts while running the `rebase` command.  Resolve
     all conflicts, then continue the `rebase`:
@@ -165,9 +165,9 @@ of or do.
 
 1.  After making your changes and committing them locally, you need to
     Rebase your branch with
-    the the `upstream/1.5/develop` branch:
+    the the `upstream/1.8/develop` branch:
 
-        $ git rebase -f upstream/1.5/develop
+        $ git rebase -f upstream/1.8/develop
 
 2.  You will need to Force Push your changes up to GitHub.  This will
     automatically update your Pull Request:
