@@ -115,7 +115,7 @@ keep in mind:
     **Note:** If the contribution is submitted to the wrong branch, you will
     be asked to re-submit on the correct branch.
 
-2.  Ensure you follow the FuelPHP Coding Standards.
+2.  Ensure you follow the [FuelPHP Coding Standards](http://fuelphp.com/docs/general/coding_standards.html).
 3.  Unit Tests should be submitted with the contribution if applicable.
 4.  A separate complimentary contribution should be submitted to the `doc`
     repository containing the documentation for your change if applicable.
