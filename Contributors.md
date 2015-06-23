@@ -17,3 +17,4 @@ Contributors
 * [Abdelrahman Mahmoud](https://github.com/abdelm) ([@abdel_m](http://twitter.com/abdel_m)) - Original Url & Pagination classes, few bug fixes & some other contributions.
 * [Ray Clanan](https://github.com/rclanan) - Spell checks
 * [Julian Espérat](https://github.com/Savageman) - Bugfix in Parser_Markdown
+* [Daijiro Wachi](https://github.com/watilde) ([@watilde](https://twitter.com/watilde)) - Added --with-test option for oil generate to create test scaffold.
