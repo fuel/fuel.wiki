@@ -18,3 +18,4 @@ Contributors
 * [Ray Clanan](https://github.com/rclanan) - Spell checks
 * [Julian Espérat](https://github.com/Savageman) - Bugfix in Parser_Markdown
 * [Daijiro Wachi](https://github.com/watilde) ([@watilde](https://twitter.com/watilde)) - Added --with-test option for oil generate to create test scaffold.
+* [TOYOZUMI Kouichi](https://github.com/TOYOZUMIKouichi)([@TOYOZUMIKouichi](https://twitter.com/TOYOZUMIKouichi) - fix PHP docs.
