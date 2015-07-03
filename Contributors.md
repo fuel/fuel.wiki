@@ -19,3 +19,4 @@ Contributors
 * [Julian Espérat](https://github.com/Savageman) - Bugfix in Parser_Markdown
 * [Daijiro Wachi](https://github.com/watilde) ([@watilde](https://twitter.com/watilde)) - Added --with-test option for oil generate to create test scaffold.
 * [TOYOZUMI Kouichi](https://github.com/TOYOZUMIKouichi)([@TOYOZUMIKouichi](https://twitter.com/TOYOZUMIKouichi)) - fix PHP docs.
+* [TAKANO Mitsuhiro](https://github.com/takano32)([@takano32](https://twitter.com/takano32)) - Conducting some Pull Request such as [#1878](https://github.com/fuel/core/pull/1878), [#1879](https://github.com/fuel/core/pull/1879) and [#1880](https://github.com/fuel/core/pull/1880).
