@@ -14,11 +14,11 @@ Steps to execute when releasing a new version of FuelPHP
 
 ## Minor release updates
 
-Steps 1 to 3 as above.
-4. Merge the current develop back into the latest master.
-5. Change the dependencies in the composer back from "dev-1.x/develop" to "1.x.*"
+1. Steps 1 to 3 as above.
+2. Merge the current develop back into the latest master.
+3. Change the dependencies in the composer back from "dev-1.x/develop" to "1.x.*"
    see https://github.com/fuel/core/issues/1987
-Steps 6 to 9 as above.
+4. Steps 6 to 9 as above.
 
 ## website activities:
 
