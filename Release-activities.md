@@ -10,10 +10,8 @@ Steps to execute when releasing a new version of FuelPHP
 7. Remove the '-dev' suffix from the Fuel::$version and the Docs version number in master.
 8. Tag the new version.
 9. Create a fuelphp-version zip file from master, and upload it to the website.
-10. Add the new zip file to the download page on the website.
-11. Change the variable data so the button on the homepage gets updated too.
-12. Branch the current develop to the new develop, make the new develop repo's current.
-13. Bump the Fuel::$version and the Docs version number.
+10. Branch the current develop to the new develop, make the new develop repo's current.
+11. Bump the Fuel::$version and the Docs version number.
 
 ## Minor release updates:
 
@@ -21,7 +19,7 @@ Steps to execute when releasing a new version of FuelPHP
 2. Merge the current develop back into the latest master.
 3. Change the dependencies in the composer back from "dev-1.x/develop" to "1.x.*"
    see https://github.com/fuel/core/issues/1987
-4. Steps 6 to 13 as above.
+4. Steps 6 to 11 as above.
 
 ## website activities:
 
