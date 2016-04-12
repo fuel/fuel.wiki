@@ -12,7 +12,7 @@ Steps to execute when releasing a new version of FuelPHP
 8. Branch the current develop to the new develop, make the new develop repo's current.
 9. Bump the Fuel::$version and the Docs version number.
 
-## Minor release updates
+## Minor release updates:
 
 1. Steps 1 to 3 as above.
 2. Merge the current develop back into the latest master.
