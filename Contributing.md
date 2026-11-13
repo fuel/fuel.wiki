@@ -124,7 +124,7 @@ keep in mind:
     The best way to do this is to make a branch off of the current version's
     `develop` branch:
 
-        $ git checkout BRANCH_NAME 1.8/develop
+        $ git checkout BRANCH_NAME 1.9/develop
 
     **Note:** If the contribution is submitted to the wrong branch, you will
     be asked to re-submit on the correct branch.
@@ -144,16 +144,16 @@ changes from the original repository.
 When updating your branch, you should use `rebase` and not merge in the
 changes:
 
-1.  Update your `1.8/develop` branch with changes from `upstream`:
+1.  Update your `1.9/develop` branch with changes from `upstream`:
 
-        $ git checkout 1.8/develop
+        $ git checkout 1.9/develop
         $ git fetch upstream
-        $ git merge upstream/1.8/develop
+        $ git merge upstream/1.9/develop
 
-2.  Rebase your branch with the `1.8/develop` branch:
+2.  Rebase your branch with the `1.9/develop` branch:
 
         $ git checkout BRANCH_NAME
-        $ git rebase 1.8/develop
+        $ git rebase 1.9/develop
 
     You may get merge conflicts while running the `rebase` command.  Resolve
     all conflicts, then continue the `rebase`:
@@ -179,9 +179,9 @@ of or do.
 
 1.  After making your changes and committing them locally, you need to
     Rebase your branch with
-    the the `upstream/1.8/develop` branch:
+    the the `upstream/1.9/develop` branch:
 
-        $ git rebase -f upstream/1.8/develop
+        $ git rebase -f upstream/1.9/develop
 
 2.  You will need to Force Push your changes up to GitHub.  This will
     automatically update your Pull Request:
@@ -194,6 +194,3 @@ Once we are satisfied, we will merge and close your Pull Request.
 
 * [Git Reference](http://gitref.org/)
 * [FuelPHP GitHub](https://github.com/fuel)
-
-If you have any questions, you can usually find at least one of the core
-developers in our IRC channel: #fuelphp on FreeNode
